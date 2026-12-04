@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "app": "KonaTa",
+  "packageName": "com.konata.movie_app",
+  "versionName": "1.3.1",
+  "publishedAt": "2026-12-04",
+  "minSupportedCode": 0,
+  "force": false,
+  "changelog": [
+    "更新源改为 GitHub 发布仓库 hanximeng/konata_app，移除 jsDelivr 缓存导致的延迟",
+    "清单改为强制回源读取，发版后立即能被检测到",
+    "新增一键发布脚本：提交清单、建 Release、传双架构 APK"
+  ],
+  "variants": {
+    "arm64-v8a": {
+      "versionCode": 36,
+      "size": 25697617,
+      "sha256": "cc3bfc7104de944c0ea72a59999225207eb00cc7af4ffa2f18c6174b8d6885b0",
+      "urls": [
+        "https://github.com/hanximeng/konata_app/releases/download/v1.3.1/KonaTa-1.3.1-arm64-v8a.apk",
+        "https://ghfast.top/https://github.com/hanximeng/konata_app/releases/download/v1.3.1/KonaTa-1.3.1-arm64-v8a.apk",
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v1.3.1/KonaTa-1.3.1-arm64-v8a.apk"
+      ]
+    },
+    "armeabi-v7a": {
+      "versionCode": 36,
+      "size": 23633237,
+      "sha256": "c21a044e6bba1ec7a583a0b4f9b3aead6e7b9fa4b246737a04d1403ceb7e89a7",
+      "urls": [
+        "https://github.com/hanximeng/konata_app/releases/download/v1.3.1/KonaTa-1.3.1-armeabi-v7a.apk",
+        "https://ghfast.top/https://github.com/hanximeng/konata_app/releases/download/v1.3.1/KonaTa-1.3.1-armeabi-v7a.apk",
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v1.3.1/KonaTa-1.3.1-armeabi-v7a.apk"
+      ]
+    }
+  }
+}
