@@ -2,40 +2,38 @@
   "schema": 1,
   "app": "KonaTa",
   "packageName": "com.konata.movie_app",
-  "versionName": "1.3.5",
+  "versionName": "1.3.6",
   "publishedAt": "2026-12-04",
   "minSupportedCode": 0,
   "force": false,
   "changelog": [
-    "移除「广告提前跳过」：广告分片在代理层已直接剔除，播放器侧跳转已无意义",
-    "更新包支持分片多线程下载，速度偏低自动退回单线程",
-    "更新检查新增 jsDelivr 兜底，移除已失效的 ghfast 镜像",
-    "下载完成的更新包会被记住，退出安装后再次检查可直接安装",
-    "关于页重做：版本信息、检查更新、功能速览与免责声明",
-    "内置 18 个常用资源站，全新安装开箱可搜",
-    "视频缓存变为真正的总开关，增强缓冲与预加载依赖它",
-    "锁定按钮去掉「已锁定」文字；横屏未锁定时随重力转向，锁定后固定当前方向",
-    "配置页「解析」按钮统一为次级样式"
+    "首页重做：继续观看（接着上次进度）、四宫格快捷入口，不再只有搜索框",
+    "我的页重做：观看/收藏/离线三格概览，去掉与设置页重复的清缓存与清搜索历史",
+    "详情页剧情简介直接展示，默认三行可展开，不用再点「更多」",
+    "空态/错误态统一：收藏、历史、下载、列表、资源站页改用同一套图标圆底样式",
+    "设置页补齐「下载」「数据管理」分组标题",
+    "资源站管理页图标从 Material 换成 Lucide，与全局风格统一",
+    "修复设置页 10 处异步 context 使用、universal_io 未声明依赖等静态检查问题"
   ],
   "variants": {
     "arm64-v8a": {
-      "versionCode": 40,
-      "size": 25697913,
-      "sha256": "964a026e237cc7713c9c2445a35f4ab61940ad1bb650d43532c7a782df142dc2",
+      "versionCode": 41,
+      "size": 25697797,
+      "sha256": "e83739a4f21610db2c9228fd11c7012d9cf9a841d920229679c947e1793f940a",
       "urls": [
-        "https://github.com/hanximeng/konata_app/releases/download/v1.3.5/KonaTa-1.3.5-arm64-v8a.apk",
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v1.3.5/KonaTa-1.3.5-arm64-v8a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v1.3.5/KonaTa-1.3.5-arm64-v8a.apk"
+        "https://github.com/hanximeng/konata_app/releases/download/v1.3.6/KonaTa-1.3.6-arm64-v8a.apk",
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v1.3.6/KonaTa-1.3.6-arm64-v8a.apk",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v1.3.6/KonaTa-1.3.6-arm64-v8a.apk"
       ]
     },
     "armeabi-v7a": {
-      "versionCode": 40,
-      "size": 23666301,
-      "sha256": "b5120e0c1d686cc2f3736c4a73ce3576045bcd61e33a4aca63c01a9c60b04838",
+      "versionCode": 41,
+      "size": 23666185,
+      "sha256": "1d7c886c89d189839b8e4d9e44f50064d6a06868d85e1b50952d32aa0e9c83a9",
       "urls": [
-        "https://github.com/hanximeng/konata_app/releases/download/v1.3.5/KonaTa-1.3.5-armeabi-v7a.apk",
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v1.3.5/KonaTa-1.3.5-armeabi-v7a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v1.3.5/KonaTa-1.3.5-armeabi-v7a.apk"
+        "https://github.com/hanximeng/konata_app/releases/download/v1.3.6/KonaTa-1.3.6-armeabi-v7a.apk",
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v1.3.6/KonaTa-1.3.6-armeabi-v7a.apk",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v1.3.6/KonaTa-1.3.6-armeabi-v7a.apk"
       ]
     }
   }
