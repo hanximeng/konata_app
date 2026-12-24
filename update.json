@@ -37,8 +37,8 @@
     },
     "windows-x64": {
       "versionCode": 216,
-      "size": 53416071,
-      "sha256": "101925222d2b893f2f3e5d6c8131de4e94d56c1136e0e25f47d616807b5d8f57",
+      "size": 53283343,
+      "sha256": "c0b9af3ade4a57caafc5d9a8659aa4eb1d7c43202ca2b93a700d50057f84b3bb",
       "urls": [
         "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe",
         "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe",
