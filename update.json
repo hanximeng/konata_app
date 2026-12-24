@@ -20,9 +20,9 @@
       "size": 29011338,
       "sha256": "e9f56675ec0480204971e399d44a3f253d64575480bba32b3e18836843494e55",
       "urls": [
-        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk",
         "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk"
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk"
       ]
     },
     "armeabi-v7a": {
@@ -30,9 +30,9 @@
       "size": 27012494,
       "sha256": "ee65aeb03fbceb2e79a47412b35d293c4f8457c8e32c228cc12ec6878f68f37b",
       "urls": [
-        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk",
         "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk"
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk"
       ]
     },
     "windows-x64": {
@@ -40,9 +40,9 @@
       "size": 108596224,
       "sha256": "63f759de019a37eaaa83ee39041d4e34a290f7a895542a8d1082e54902df99dd",
       "urls": [
-        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe",
         "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe"
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe"
       ]
     }
   }
