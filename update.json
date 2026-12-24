@@ -2,51 +2,37 @@
   "schema": 1,
   "app": "KonaTa",
   "packageName": "com.konata.movie_app",
-  "versionName": "2.1.0",
-  "publishedAt": "2026-12-13",
+  "versionName": "2.2.136",
+  "publishedAt": "2026-12-24",
   "minSupportedCode": 0,
   "force": false,
   "changelog": [
-    "新增 Windows 桌面端：无边框自绘标题栏、全屏、窗口图标统一",
-    "新增下载后转 MP4（无损重封装，画质不变）",
-    "新增首次使用引导，无站点时引导从 GitHub 获取",
-    "音量模型修正：拖动只调系统媒体音量，不再压低影片音量",
-    "修复退出播放页偶发仍有声音",
-    "修复换源会混入其他季的剧集",
-    "修复响度被乘两次导致声音偏小",
-    "日志导出改到公共下载目录并支持分享",
-    "一起看功能收进开发者模式，默认不显示",
-    "修复安卓端 libmpv 残留，APK 体积减少约 11MB"
+    "全新四皮肤界面：首页、发现、我的、搜索、详情、播放页统一布局与组件",
+    "新增 Windows 桌面端：无边框标题栏、全屏、窗口图标统一",
+    "播放器升级：投屏、倍速、手势、后台播放、广告分片过滤、断点续播",
+    "新增首次使用引导、资源站管理/测速/健康检查、GitHub 站点清单",
+    "移除一起看等不稳定功能",
+    "修复若干稳定性、布局与性能问题"
   ],
   "variants": {
     "arm64-v8a": {
-      "versionCode": 77,
-      "size": 25985071,
-      "sha256": "f7b50a4bcb69b70366bd986805225f23dd23b69c0d417aa5243d154f80984039",
+      "versionCode": 216,
+      "size": 29011338,
+      "sha256": "e9f56675ec0480204971e399d44a3f253d64575480bba32b3e18836843494e55",
       "urls": [
-        "https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-arm64-v8a.apk",
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-arm64-v8a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-arm64-v8a.apk"
+        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk",
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk"
       ]
     },
     "armeabi-v7a": {
-      "versionCode": 77,
-      "size": 23889219,
-      "sha256": "864b6bc8f2602282729d42145eecefb0f3b2b58a09f442c4ae50c3aa4c1d001f",
+      "versionCode": 216,
+      "size": 27012494,
+      "sha256": "ee65aeb03fbceb2e79a47412b35d293c4f8457c8e32c228cc12ec6878f68f37b",
       "urls": [
-        "https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-armeabi-v7a.apk",
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-armeabi-v7a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-armeabi-v7a.apk"
-      ]
-    },
-    "windows-x64": {
-      "versionCode": 77,
-      "size": 52708137,
-      "sha256": "a2ae98789a066e3ea999d329884a416368a7e3d11a79a3467b1e2e7d64254e8b",
-      "urls": [
-        "https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-windows-x64-setup.exe",
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-windows-x64-setup.exe",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.1.0/KonaTa-2.1.0-windows-x64-setup.exe"
+        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk",
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk"
       ]
     }
   }
