@@ -2,47 +2,56 @@
   "schema": 1,
   "app": "KonaTa",
   "packageName": "com.konata.movie_app",
-  "versionName": "2.2.136",
-  "publishedAt": "2026-12-24",
+  "versionName": "2.3.0",
+  "publishedAt": "2026-12-26",
   "minSupportedCode": 0,
   "force": false,
   "changelog": [
-    "全新四皮肤界面：首页、发现、我的、搜索、详情、播放页统一布局与组件",
-    "新增 Windows 桌面端：无边框标题栏、全屏、窗口图标统一",
-    "播放器升级：投屏、倍速、手势、后台播放、广告分片过滤、断点续播",
-    "新增首次使用引导、资源站管理/测速/健康检查、GitHub 站点清单",
-    "移除一起看等不稳定功能",
-    "修复若干稳定性、布局与性能问题"
+    "1. 发现页改版",
+    "- 新增「榜单」一级入口，豆瓣榜单与番剧时间表独立展示",
+    "- 发现页直接展示大分类、分类、地区、年份筛选",
+    "2. 榜单页优化",
+    "- 番剧时间表移动到豆瓣榜单之前",
+    "- 栏目卡、榜单 Chip、星期栏统一 App 视觉",
+    "- 修复文字垂直居中与 TextScale 1.3 溢出",
+    "3. Windows 正式版",
+    "- 应用内更新支持读取安装目录并切换安装/更新模式",
+    "- 修复无边框窗口最大化任务栏、白色描边和标题栏问题",
+    "4. 播放与列表修复",
+    "- 修复左横屏锁定后被强制转为右横屏",
+    "5. 稳定性",
+    "- 更新清单镜像优先、GitHub 兜底",
+    "- 修复若干布局、下载线路和资源站异常问题"
   ],
   "variants": {
     "arm64-v8a": {
-      "versionCode": 216,
-      "size": 29011338,
-      "sha256": "e9f56675ec0480204971e399d44a3f253d64575480bba32b3e18836843494e55",
+      "versionCode": 230,
+      "size": 28815470,
+      "sha256": "be132e461672f606640bc3f614bd93a01123c8908d9a0c165435a7e3a1e9968d",
       "urls": [
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk",
-        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-arm64-v8a.apk"
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-arm64-v8a.apk",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-arm64-v8a.apk",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-arm64-v8a.apk"
       ]
     },
     "armeabi-v7a": {
-      "versionCode": 216,
-      "size": 27012494,
-      "sha256": "ee65aeb03fbceb2e79a47412b35d293c4f8457c8e32c228cc12ec6878f68f37b",
+      "versionCode": 230,
+      "size": 26816626,
+      "sha256": "7a8616c914245d02d12cfd2d2e4da4bd8d714a359e226a1e3ce388a5e1d99b99",
       "urls": [
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk",
-        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-armeabi-v7a.apk"
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-armeabi-v7a.apk",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-armeabi-v7a.apk",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-armeabi-v7a.apk"
       ]
     },
     "windows-x64": {
-      "versionCode": 216,
-      "size": 108596224,
-      "sha256": "63f759de019a37eaaa83ee39041d4e34a290f7a895542a8d1082e54902df99dd",
+      "versionCode": 230,
+      "size": 107905024,
+      "sha256": "779946d89bcf462bdf699ca4d862f2e61f11e62e2fa87cc9920642a9a7be433b",
       "urls": [
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe",
-        "https://github.com/hanximeng/konata_app/releases/download/v2.2.136/KonaTa-2.2.136-windows-x64-setup.exe"
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-windows-x64-setup.exe",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-windows-x64-setup.exe",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-windows-x64-setup.exe"
       ]
     }
   }
