@@ -2,56 +2,42 @@
   "schema": 1,
   "app": "KonaTa",
   "packageName": "com.konata.movie_app",
-  "versionName": "2.3.0",
-  "publishedAt": "2026-12-26",
+  "versionName": "2.3.1",
+  "publishedAt": "2026-12-30",
   "minSupportedCode": 0,
   "force": false,
   "changelog": [
-    "1. 发现页改版",
-    "- 新增「榜单」一级入口，豆瓣榜单与番剧时间表独立展示",
-    "- 发现页直接展示大分类、分类、地区、年份筛选",
-    "2. 榜单页优化",
-    "- 番剧时间表移动到豆瓣榜单之前",
-    "- 栏目卡、榜单 Chip、星期栏统一 App 视觉",
-    "- 修复文字垂直居中与 TextScale 1.3 溢出",
-    "3. Windows 正式版",
-    "- 应用内更新支持读取安装目录并切换安装/更新模式",
-    "- 修复无边框窗口最大化任务栏、白色描边和标题栏问题",
-    "4. 播放与列表修复",
-    "- 修复左横屏锁定后被强制转为右横屏",
-    "5. 稳定性",
-    "- 更新清单镜像优先、GitHub 兜底",
-    "- 修复若干布局、下载线路和资源站异常问题"
+    "发现页、番剧时间表与榜单加载新增骨架屏；播放页单集电影封面自动回退；主按钮与深色模式文字对比度优化；新增影片与 App 分享：纯白简约分享卡、二维码、保存到系统相册；完善液态玻璃、字号四档、选择器、图标对齐与播放体验。"
   ],
   "variants": {
     "arm64-v8a": {
-      "versionCode": 230,
-      "size": 28815470,
-      "sha256": "be132e461672f606640bc3f614bd93a01123c8908d9a0c165435a7e3a1e9968d",
+      "versionCode": 2294,
+      "size": 26591579,
+      "sha256": "9aaf665deeff462b2f8cc8876749a8c6033f78bfb495a88f31d2b147874fdf6e",
       "urls": [
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-arm64-v8a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-arm64-v8a.apk",
-        "https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-arm64-v8a.apk"
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-arm64-v8a.apk",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-arm64-v8a.apk",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-arm64-v8a.apk"
       ]
     },
     "armeabi-v7a": {
-      "versionCode": 230,
-      "size": 26816626,
-      "sha256": "7a8616c914245d02d12cfd2d2e4da4bd8d714a359e226a1e3ce388a5e1d99b99",
+      "versionCode": 1294,
+      "size": 24610415,
+      "sha256": "6977bbdb8905a89caa5f8189c94fcafbbb975d0c80b11379a6e8e6e3df33c6db",
       "urls": [
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-armeabi-v7a.apk",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-armeabi-v7a.apk",
-        "https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-armeabi-v7a.apk"
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-armeabi-v7a.apk",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-armeabi-v7a.apk",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-armeabi-v7a.apk"
       ]
     },
     "windows-x64": {
-      "versionCode": 230,
-      "size": 107905024,
-      "sha256": "779946d89bcf462bdf699ca4d862f2e61f11e62e2fa87cc9920642a9a7be433b",
+      "versionCode": 294,
+      "size": 107929600,
+      "sha256": "882d1c6bf45ec71594e29c7814a1fe2c42be3f75256f994fc8ff8e0d01d27986",
       "urls": [
-        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-windows-x64-setup.exe",
-        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-windows-x64-setup.exe",
-        "https://github.com/hanximeng/konata_app/releases/download/v2.3.0/KonaTa-2.3.0-windows-x64-setup.exe"
+        "https://gh-proxy.com/https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-windows-x64-setup.exe",
+        "https://ghproxy.net/https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-windows-x64-setup.exe",
+        "https://github.com/hanximeng/konata_app/releases/download/v2.3.1/KonaTa-2.3.1-windows-x64-setup.exe"
       ]
     }
   }
